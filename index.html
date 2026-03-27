@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prajakta Kale | Software QA Engineer</title>
+  <meta name="description" content="Portfolio of Prajakta Kale – Software QA Engineer with 6+ years in Manual, Automation, API & Web Testing. Based in Pune, India." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">PK<span class="logo-dot">.</span></a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certifications">Certs</a></li>
+        <li><a href="#contact" class="nav-cta">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section id="home" class="hero">
+    <canvas id="particleCanvas"></canvas>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="status-dot"></span> Open to Opportunities
+      </div>
+      <h1 class="hero-name">Prajakta <span class="gradient-text">Kale</span></h1>
+      <div class="hero-role">
+        <span>I am a </span>
+        <span class="typewriter" id="typewriter"></span>
+        <span class="cursor">|</span>
+      </div>
+      <p class="hero-desc">
+        6+ years crafting quality across enterprise SaaS platforms — catching bugs before users do,
+        automating the mundane, and shipping with confidence.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-outline">Hire Me</a>
+      </div>
+      <div class="hero-socials">
+        <a href="https://www.linkedin.com/in/prajakta-kale-11a955177" target="_blank" class="social-link" title="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        </a>
+        <a href="mailto:prajaktakale08@gmail.com" class="social-link" title="Email">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/></svg>
+        </a>
+        <a href="tel:+919657643011" class="social-link" title="Phone">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-ring ring-1"></div>
+      <div class="hero-ring ring-2"></div>
+      <div class="hero-ring ring-3"></div>
+      <div class="hero-avatar">
+        <div class="avatar-inner">
+          <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="100" cy="75" r="40" fill="#0ff2" stroke="#0ff5" stroke-width="2"/>
+            <path d="M40 170 Q100 130 160 170" fill="#0ff2" stroke="#0ff5" stroke-width="2"/>
+            <circle cx="100" cy="75" r="38" fill="url(#avatarGrad)"/>
+            <defs>
+              <radialGradient id="avatarGrad" cx="50%" cy="40%">
+                <stop offset="0%" stop-color="#00f5ff44"/>
+                <stop offset="100%" stop-color="#7c3aed33"/>
+              </radialGradient>
+            </defs>
+          </svg>
+          <div class="avatar-text">QA</div>
+        </div>
+      </div>
+      <!-- Floating tech badges -->
+      <div class="float-badge b1">Selenium</div>
+      <div class="float-badge b2">Azure DevOps</div>
+      <div class="float-badge b3">Postman</div>
+      <div class="float-badge b4">ISTQB</div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+      <span>Scroll Down</span>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Who I Am</span>
+        <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p class="about-lead">
+            I'm a <strong>Software QA Engineer</strong> based in Pune, India, with over
+            <strong>6 years</strong> of experience ensuring enterprise SaaS products ship with
+            confidence and quality.
+          </p>
+          <p>
+            Currently at <strong>Cyncly</strong>, I lead test planning, strategy, and execution for
+            content and catalog management platforms used globally. I thrive bridging the gap between
+            development and delivery — from writing the first test case to validating production hotfixes.
+          </p>
+          <p>
+            My approach: <em>test early, test smart, automate the repetitive, and always advocate for the end user.</em>
+          </p>
+          <div class="about-tags">
+            <span class="tag">🧪 Manual Testing</span>
+            <span class="tag">🤖 Automation</span>
+            <span class="tag">🔗 API Testing</span>
+            <span class="tag">☁️ Cloud Platforms</span>
+            <span class="tag">🧑‍🏫 Mentorship</span>
+            <span class="tag">📋 Agile/Scrum</span>
+          </div>
+        </div>
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-number" data-count="6">0</div>
+            <div class="stat-label">Years Experience</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number" data-count="3">0</div>
+            <div class="stat-label">Companies</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number" data-count="500">0</div>
+            <div class="stat-label">Test Cases / Sprint</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number" data-count="4">0</div>
+            <div class="stat-label">Major Projects</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number" data-count="100">0</div>
+            <div class="stat-label">Bugs Prevented (%)</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number" data-count="3">0</div>
+            <div class="stat-label">Testing Types</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SKILLS ========== -->
+  <section id="skills" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What I Know</span>
+        <h2 class="section-title">Technical <span class="gradient-text">Skills</span></h2>
+      </div>
+      <div class="skills-layout">
+        <div class="skill-bars">
+          <h3 class="skills-subtitle">Proficiency</h3>
+          <div class="skill-bar-item">
+            <div class="skill-bar-header"><span>Manual Testing</span><span class="skill-pct">95%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-width="95"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-header"><span>API Testing (Postman)</span><span class="skill-pct">88%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-width="88"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-header"><span>Azure DevOps / TFS</span><span class="skill-pct">90%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-width="90"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-header"><span>Selenium (Java)</span><span class="skill-pct">75%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-width="75"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-header"><span>SQL / Database Testing</span><span class="skill-pct">80%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-width="80"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-header"><span>Agile / Scrum</span><span class="skill-pct">92%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-width="92"></div></div>
+          </div>
+        </div>
+        <div class="tech-grid">
+          <h3 class="skills-subtitle">Technologies & Tools</h3>
+          <div class="tech-cards">
+            <div class="tech-card" data-tooltip="Test Automation">
+              <div class="tech-icon">🦾</div>
+              <div class="tech-name">Selenium</div>
+            </div>
+            <div class="tech-card" data-tooltip="API Platform">
+              <div class="tech-icon">📬</div>
+              <div class="tech-name">Postman</div>
+            </div>
+            <div class="tech-card" data-tooltip="DevOps & Bug Tracking">
+              <div class="tech-icon">☁️</div>
+              <div class="tech-name">Azure DevOps</div>
+            </div>
+            <div class="tech-card" data-tooltip="Programming Language">
+              <div class="tech-icon">☕</div>
+              <div class="tech-name">Java</div>
+            </div>
+            <div class="tech-card" data-tooltip="Database Validation">
+              <div class="tech-icon">🗄️</div>
+              <div class="tech-name">SQL / MySQL</div>
+            </div>
+            <div class="tech-card" data-tooltip="Legacy Bug Tracking">
+              <div class="tech-icon">📌</div>
+              <div class="tech-name">TFS</div>
+            </div>
+            <div class="tech-card" data-tooltip="Industry Certified">
+              <div class="tech-icon">🏅</div>
+              <div class="tech-name">ISTQB</div>
+            </div>
+            <div class="tech-card" data-tooltip="Operating Systems">
+              <div class="tech-icon">🖥️</div>
+              <div class="tech-name">Windows / Linux</div>
+            </div>
+          </div>
+          <div class="testing-types">
+            <h3 class="skills-subtitle" style="margin-top:2rem">Testing Expertise</h3>
+            <div class="type-chips">
+              <span class="chip chip-cyan">Functional Testing</span>
+              <span class="chip chip-purple">Regression Testing</span>
+              <span class="chip chip-pink">Smoke Testing</span>
+              <span class="chip chip-cyan">API Testing</span>
+              <span class="chip chip-purple">Performance Testing</span>
+              <span class="chip chip-pink">Integration Testing</span>
+              <span class="chip chip-cyan">Web Automation</span>
+              <span class="chip chip-purple">Mobile Testing</span>
+              <span class="chip chip-pink">UAT Support</span>
+              <span class="chip chip-cyan">End-to-End Testing</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== EXPERIENCE ========== -->
+  <section id="experience" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Career Journey</span>
+        <h2 class="section-title">Work <span class="gradient-text">Experience</span></h2>
+      </div>
+      <div class="timeline">
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content glass-card">
+            <div class="tl-header">
+              <div>
+                <h3 class="tl-role">Software QA Engineer</h3>
+                <p class="tl-company">🏢 Cyncly (Enterprise SaaS — Furniture & Design Industry)</p>
+              </div>
+              <span class="tl-date">Mar 2019 – Present</span>
+            </div>
+            <p class="tl-desc">
+              Lead QA across multiple product lines for a global enterprise SaaS company. Responsible for
+              test strategy, execution, release readiness, 3rd-level production support, and mentoring junior engineers.
+            </p>
+            <div class="tl-highlights">
+              <span class="highlight">✅ Test Planning & Strategy</span>
+              <span class="highlight">✅ Azure DevOps</span>
+              <span class="highlight">✅ Go-Live Readiness</span>
+              <span class="highlight">✅ Junior QA Mentorship</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content glass-card">
+            <div class="tl-header">
+              <div>
+                <h3 class="tl-role">Software QA Engineer</h3>
+                <p class="tl-company">🏢 2020 Inc. (Interior Design Software)</p>
+              </div>
+              <span class="tl-date">~2018 – 2019</span>
+            </div>
+            <p class="tl-desc">
+              Tested the PCS (Project Collaboration System) web application — a module-heavy platform
+              requiring deep functional and regression coverage. Used TFS for defect lifecycle management.
+            </p>
+            <div class="tl-highlights">
+              <span class="highlight">✅ Functional Testing</span>
+              <span class="highlight">✅ TFS Bug Tracking</span>
+              <span class="highlight">✅ SDLC / STLC</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot dot-past"></div>
+          <div class="timeline-content glass-card">
+            <div class="tl-header">
+              <div>
+                <h3 class="tl-role">Network Engineer</h3>
+                <p class="tl-company">📡 Idea Cellular Ltd. (Telecom)</p>
+              </div>
+              <span class="tl-date">Jul 2017 – Nov 2018</span>
+            </div>
+            <p class="tl-desc">
+              Worked on ECI Network Management System for SDH/MPLS layers. Managed switches, routers,
+              and telecom systems to support seamless voice and data services — building strong technical
+              foundations before transitioning into software quality.
+            </p>
+            <div class="tl-highlights">
+              <span class="highlight">📡 NMS / SDH / MPLS</span>
+              <span class="highlight">📡 Switches & Routers</span>
+              <span class="highlight">📡 Network Ops</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROJECTS ========== -->
+  <section id="projects" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What I've Tested</span>
+        <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+      </div>
+      <div class="projects-grid">
+
+        <div class="project-card glass-card">
+          <div class="project-header">
+            <div class="project-icon">🌐</div>
+            <div class="project-tag">Cyncly</div>
+          </div>
+          <h3 class="project-title">Content Studio</h3>
+          <p class="project-desc">
+            A sophisticated content management platform for catalog creation, pricing workflows,
+            and publishing pipelines. Tested role-based access controls, publishing workflows,
+            and multi-region compatibility.
+          </p>
+          <div class="project-stack">
+            <span>Functional</span>
+            <span>API Testing</span>
+            <span>Regression</span>
+            <span>Azure DevOps</span>
+          </div>
+          <div class="project-points">
+            <p>🔹 Verified role-based access & user permissions</p>
+            <p>🔹 Cross-browser & Cyncly design app integration</p>
+            <p>🔹 Weekly QA summary reporting</p>
+          </div>
+        </div>
+
+        <div class="project-card glass-card featured">
+          <div class="project-badge">Featured</div>
+          <div class="project-header">
+            <div class="project-icon">📦</div>
+            <div class="project-tag">Cyncly</div>
+          </div>
+          <h3 class="project-title">CIC — Content in Cloud</h3>
+          <p class="project-desc">
+            Enterprise cloud content platform handling catalog data, deployments, and
+            content distribution at scale. Full-stack QA including functional, API, and
+            performance testing plus Go-Live support.
+          </p>
+          <div class="project-stack">
+            <span>Functional</span>
+            <span>API Testing</span>
+            <span>Performance</span>
+            <span>Go-Live</span>
+          </div>
+          <div class="project-points">
+            <p>🔹 End-to-end testing across web, API & cloud</p>
+            <p>🔹 3rd-level production support & hotfix validation</p>
+            <p>🔹 Scrum ceremonies & sprint delivery</p>
+          </div>
+        </div>
+
+        <div class="project-card glass-card">
+          <div class="project-header">
+            <div class="project-icon">✍️</div>
+            <div class="project-tag">Cyncly</div>
+          </div>
+          <h3 class="project-title">Catalog Authoring Hub</h3>
+          <p class="project-desc">
+            Web-based authoring tool enabling catalog owners to create and manage structured
+            product data. Focused on functional and regression testing of complex content workflows.
+          </p>
+          <div class="project-stack">
+            <span>Functional</span>
+            <span>Regression</span>
+            <span>Smoke Testing</span>
+          </div>
+          <div class="project-points">
+            <p>🔹 Test scenario design from requirements</p>
+            <p>🔹 Defect lifecycle management in Azure DevOps</p>
+            <p>🔹 Collaborated with BA, PO & Scrum Master</p>
+          </div>
+        </div>
+
+        <div class="project-card glass-card">
+          <div class="project-header">
+            <div class="project-icon">🏗️</div>
+            <div class="project-tag">2020 Inc.</div>
+          </div>
+          <h3 class="project-title">PCS — Project Collaboration</h3>
+          <p class="project-desc">
+            A project collaboration platform for the interior design industry, enabling teams to manage
+            design specifications at scale. Conducted module-level functional and regression testing.
+          </p>
+          <div class="project-stack">
+            <span>Functional</span>
+            <span>Regression</span>
+            <span>TFS</span>
+          </div>
+          <div class="project-points">
+            <p>🔹 Multi-module application testing</p>
+            <p>🔹 Defect lifecycle in TFS</p>
+            <p>🔹 Daily status reporting</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CERTIFICATIONS ========== -->
+  <section id="certifications" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Credentials</span>
+        <h2 class="section-title">Certifications & <span class="gradient-text">Education</span></h2>
+      </div>
+      <div class="certs-grid">
+
+        <div class="cert-card glass-card">
+          <div class="cert-icon">🏅</div>
+          <h3>ISTQB Foundation Level</h3>
+          <p>International Software Testing Qualifications Board</p>
+          <span class="cert-type">Industry Certification</span>
+        </div>
+
+        <div class="cert-card glass-card">
+          <div class="cert-icon">🎓</div>
+          <h3>Software Testing Bootcamp</h3>
+          <p>Qspiders — Dec 2018 to May 2019</p>
+          <span class="cert-type">Professional Training</span>
+        </div>
+
+        <div class="cert-card glass-card">
+          <div class="cert-icon">📐</div>
+          <h3>B.E. Electronics & Telecommunication</h3>
+          <p>Savitribai Phule Pune University — Class of 2017</p>
+          <span class="cert-type">Bachelor's Degree</span>
+        </div>
+
+        <div class="cert-card glass-card">
+          <div class="cert-icon">📗</div>
+          <h3>Diploma in E&TC Engineering</h3>
+          <p>Government Polytechnic, Ahilyanagar — 2011–2014</p>
+          <span class="cert-type">Diploma</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== WHAT I BRING ========== -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">My Edge</span>
+        <h2 class="section-title">Why Work With <span class="gradient-text">Me?</span></h2>
+      </div>
+      <div class="value-grid">
+        <div class="value-card glass-card">
+          <div class="value-icon">🔍</div>
+          <h3>Detail Obsessed</h3>
+          <p>I approach every test with a "test-to-break" mindset — no edge case is too small to catch.</p>
+        </div>
+        <div class="value-card glass-card">
+          <div class="value-icon">🤝</div>
+          <h3>Bridge Builder</h3>
+          <p>Fluent in both technical and business language — I connect developers, BAs, PMs, and clients seamlessly.</p>
+        </div>
+        <div class="value-card glass-card">
+          <div class="value-icon">📈</div>
+          <h3>Quality-Driven Growth</h3>
+          <p>From telecoms to SaaS QA, I've consistently grown my skills and taken on greater responsibility.</p>
+        </div>
+        <div class="value-card glass-card">
+          <div class="value-icon">🧑‍🏫</div>
+          <h3>Mentor & Leader</h3>
+          <p>I don't just test — I elevate teams. I review junior QA work and instill best practices that stick.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Get In Touch</span>
+        <h2 class="section-title">Let's <span class="gradient-text">Connect</span></h2>
+        <p class="section-subtitle">Open to full-time roles, contract work, and collaborative projects.</p>
+      </div>
+      <div class="contact-layout">
+        <div class="contact-info">
+          <div class="contact-item">
+            <div class="ci-icon">📧</div>
+            <div>
+              <p class="ci-label">Email</p>
+              <a href="mailto:prajaktakale08@gmail.com" class="ci-value">prajaktakale08@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="ci-icon">📱</div>
+            <div>
+              <p class="ci-label">Phone</p>
+              <a href="tel:+919657643011" class="ci-value">+91 9657643011</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="ci-icon">📍</div>
+            <div>
+              <p class="ci-label">Location</p>
+              <p class="ci-value">Pune, Maharashtra, India</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="ci-icon">💼</div>
+            <div>
+              <p class="ci-label">LinkedIn</p>
+              <a href="https://www.linkedin.com/in/prajakta-kale-11a955177" target="_blank" class="ci-value">prajakta-kale-11a955177</a>
+            </div>
+          </div>
+          <div class="availability-badge">
+            <span class="status-dot"></span>
+            Available for new opportunities
+          </div>
+        </div>
+        <form class="contact-form glass-card" id="contactForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" placeholder="John Doe" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Your Email</label>
+              <input type="email" id="email" placeholder="john@company.com" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" placeholder="Job Opportunity / Collaboration" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" rows="5" placeholder="Tell me about the role or how I can help..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+            <span>Send Message 🚀</span>
+          </button>
+          <div class="form-success" id="formSuccess">
+            ✅ Thanks! I'll get back to you within 24 hours.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-logo">PK<span class="logo-dot">.</span></div>
+        <p class="footer-text">Designed & Developed for <strong>Prajakta Kale</strong> · QA Engineer · Pune 🇮🇳</p>
+        <p class="footer-copy">© 2025 Prajakta Kale · All rights reserved</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
